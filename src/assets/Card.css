@@ -1,0 +1,113 @@
+.card {
+  background: #1e1e2f;
+  color: white;
+  border-radius: 20px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease-in-out;
+  margin: 20px auto;
+}
+
+.card:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.card-header {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #00c6ff;
+}
+
+.badge {
+  position: absolute;
+  top: 5px;
+  left: -10px;
+  background: gold;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 10px;
+}
+
+.name {
+  margin: 15px 0 5px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.location {
+  margin: 0;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.role {
+  margin: 5px 0 20px;
+  font-size: 16px;
+  color: #ddd;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: #00c6ff;
+  color: white;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #00c6ff;
+  color: #00c6ff;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.skills {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.skills h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  background: #2a2a3d;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #ddd;
+}
